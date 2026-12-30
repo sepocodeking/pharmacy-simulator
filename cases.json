@@ -1,0 +1,876 @@
+[
+ {
+  "t": "Feverish child",
+  "c": "Malaria",
+  "src": "STG 5.1, 4.9",
+  "i": "“My little girl has had a fever for two days. Give me something to make her better.”",
+  "q": [
+   [
+    "How old is she and how much does she weigh?",
+    "3 years, about 14 kg.",
+    1
+   ],
+   [
+    "Any fits, unusual sleepiness, or refusing to drink?",
+    "No fits. A bit sleepy but wakes and plays. Still drinking.",
+    1
+   ],
+   [
+    "Any cough, fast breathing, rash or ear pain?",
+    "No cough, no breathing problem, no rash.",
+    1
+   ],
+   [
+    "Has she had a malaria test? Mosquitoes at home?",
+    "No test. Many mosquitoes and our net is torn.",
+    1
+   ],
+   [
+    "What does her father do?",
+    "He works at the border.",
+    0
+   ]
+  ],
+  "d": [
+   [
+    "Sell artemether-lumefantrine without a test",
+    0,
+    "Antimalarials should follow a confirmed test (RDT or microscopy)."
+   ],
+   [
+    "Paracetamol, fluids, and refer to the clinic today for a malaria test",
+    40,
+    "Best: fever in a young child in a malaria area needs testing; comfort care meanwhile."
+   ],
+   [
+    "Sell amoxicillin",
+    0,
+    "No sign of bacterial infection, so an antibiotic is not justified."
+   ],
+   [
+    "Reassure and send home without advice",
+    0,
+    "Unsafe: child under 5 with 2 days of fever needs testing and safety-netting."
+   ]
+  ],
+  "o": [
+   [
+    "Give fluids often and keep her cool",
+    1
+   ],
+   [
+    "Go to the clinic urgently if fits, drowsiness, refusing to drink or fast breathing",
+    1
+   ],
+   [
+    "Check the paracetamol dose against the label and her weight",
+    1
+   ],
+   [
+    "Give aspirin for the fever",
+    0
+   ],
+   [
+    "Wrap her in thick blankets to sweat it out",
+    0
+   ]
+  ]
+ },
+ {
+  "t": "Adult with a positive malaria test",
+  "c": "Malaria",
+  "src": "STG 5.1.1",
+  "i": "A man brings a positive malaria RDT from the clinic and asks for treatment. “They said to buy the tablets.”",
+  "q": [
+   [
+    "How much do you weigh?",
+    "About 60 kg.",
+    1
+   ],
+   [
+    "Any confusion, fits, dark urine, or inability to drink?",
+    "None of those. Just fever, chills and headache.",
+    1
+   ],
+   [
+    "Any allergies or other medicines?",
+    "None.",
+    1
+   ],
+   [
+    "Which football team do you support?",
+    "Power Dynamos.",
+    0
+   ]
+  ],
+  "d": [
+   [
+    "Artemether-lumefantrine, 4 tablets twice daily for 3 days (8 h apart on day 1, then 12 h)",
+    40,
+    "Correct for 35 kg and above: 80+480 mg (4 tablets) twice daily for 3 days."
+   ],
+   [
+    "Artemether-lumefantrine, 1 tablet twice daily",
+    0,
+    "Underdose: 1 tablet is for under 15 kg."
+   ],
+   [
+    "Quinine tablets as first choice",
+    0,
+    "Quinine is reserved for confirmed treatment failure."
+   ],
+   [
+    "A single antibiotic dose",
+    0,
+    "Antibiotics do not treat malaria."
+   ]
+  ],
+  "o": [
+   [
+    "Take all 6 doses even if you feel better",
+    1
+   ],
+   [
+    "Return if you vomit the dose or symptoms worsen or persist",
+    1
+   ],
+   [
+    "Sleep under a treated net to prevent reinfection",
+    1
+   ],
+   [
+    "Stop when the fever goes",
+    0
+   ],
+   [
+    "Share leftover tablets with family",
+    0
+   ]
+  ]
+ },
+ {
+  "t": "Pregnant woman with malaria",
+  "c": "Malaria",
+  "src": "STG 6.6.1, 5.1.1",
+  "i": "A pregnant woman with fever has a positive RDT. “Is it safe for my baby to take malaria tablets?”",
+  "q": [
+   [
+    "How many weeks pregnant are you, and your weight?",
+    "20 weeks. About 55 kg.",
+    1
+   ],
+   [
+    "Any confusion, fits, severe headache or vomiting everything?",
+    "No. Fever and body pains only.",
+    1
+   ],
+   [
+    "Are you on any other medicines?",
+    "Only iron and folic acid.",
+    1
+   ],
+   [
+    "Where did you buy your phone?",
+    "At the market.",
+    0
+   ]
+  ],
+  "d": [
+   [
+    "Artemether-lumefantrine, 4 tablets twice daily for 3 days",
+    40,
+    "Recommended for uncomplicated malaria in all trimesters of pregnancy."
+   ],
+   [
+    "Add primaquine",
+    0,
+    "Primaquine is not given in pregnancy."
+   ],
+   [
+    "Withhold antimalarials until after delivery",
+    0,
+    "Untreated malaria harms mother and baby."
+   ],
+   [
+    "Sell paracetamol only",
+    0,
+    "Paracetamol does not treat the infection."
+   ]
+  ],
+  "o": [
+   [
+    "Complete the full course",
+    1
+   ],
+   [
+    "Return urgently for confusion, fits, severe headache or if tablets are vomited",
+    1
+   ],
+   [
+    "Keep attending antenatal visits and sleep under a treated net",
+    1
+   ],
+   [
+    "Stop tablets once you feel better",
+    0
+   ],
+   [
+    "Take traditional herbs together with the tablets",
+    0
+   ]
+  ]
+ },
+ {
+  "t": "Toddler with watery diarrhoea",
+  "c": "Paediatrics",
+  "src": "STG 4.5.1",
+  "i": "A mother with an 18-month-old: “She has had loose stools since yesterday.”",
+  "q": [
+   [
+    "Any blood in the stool?",
+    "No blood.",
+    1
+   ],
+   [
+    "Is she playful, drinking eagerly, any sunken eyes?",
+    "Playful, drinks normally, eyes normal.",
+    1
+   ],
+   [
+    "Vomiting or high fever?",
+    "No vomiting. Mild warmth only.",
+    1
+   ],
+   [
+    "How many loose stools so far?",
+    "About 3 watery ones.",
+    1
+   ],
+   [
+    "What is her favourite toy?",
+    "A small ball.",
+    0
+   ]
+  ],
+  "d": [
+   [
+    "ORS 50 to 100 ml after each loose stool, zinc 20 mg daily for 10 to 14 days, continue feeding",
+    40,
+    "Correct: Plan A for no dehydration, plus zinc (20 mg for 6 months and above)."
+   ],
+   [
+    "Loperamide",
+    0,
+    "Antimotility drugs can cause fatal ileus in children."
+   ],
+   [
+    "An antibiotic",
+    0,
+    "Antibiotics are not indicated for most acute watery diarrhoea."
+   ],
+   [
+    "Stop feeds and give only water",
+    0,
+    "Continued feeding is very important."
+   ]
+  ],
+  "o": [
+   [
+    "Keep breastfeeding and feeding",
+    1
+   ],
+   [
+    "Return if blood in stool, repeated vomiting, poor drinking or lethargy",
+    1
+   ],
+   [
+    "Finish the full zinc course",
+    1
+   ],
+   [
+    "Give soft drinks or juice to rehydrate",
+    0
+   ],
+   [
+    "Give a stool-stopping medicine",
+    0
+   ]
+  ]
+ },
+ {
+  "t": "Runny nose and a request for antibiotics",
+  "c": "Paediatrics",
+  "src": "STG 4.3.1",
+  "i": "A mother of a 4-year-old: “He has a runny nose and cough. Please give him amoxicillin.”",
+  "q": [
+   [
+    "Is he breathing fast or with difficulty?",
+    "No, breathing is normal.",
+    1
+   ],
+   [
+    "Any fever, ear pain, or trouble drinking?",
+    "Mild warmth. Drinking and playing normally.",
+    1
+   ],
+   [
+    "How long has this lasted?",
+    "Two days.",
+    1
+   ],
+   [
+    "How many siblings does he have?",
+    "Three.",
+    0
+   ]
+  ],
+  "d": [
+   [
+    "Amoxicillin",
+    0,
+    "Antibiotics are not indicated for the common cold."
+   ],
+   [
+    "Ceftriaxone injection",
+    0,
+    "Inappropriate and unnecessary."
+   ],
+   [
+    "Fluids, saline nasal drops and paracetamol if feverish, and explain it is viral",
+    40,
+    "Correct: supportive care only; antibiotics are NOT indicated."
+   ],
+   [
+    "Cough mixture with an antibiotic",
+    0,
+    "Fuels resistance with no benefit."
+   ]
+  ],
+  "o": [
+   [
+    "It is usually viral and settles by itself",
+    1
+   ],
+   [
+    "Return if breathing becomes fast or difficult, or he cannot drink",
+    1
+   ],
+   [
+    "Offer plenty of fluids",
+    1
+   ],
+   [
+    "Antibiotics will speed up recovery",
+    0
+   ],
+   [
+    "Give aspirin for the fever",
+    0
+   ]
+  ]
+ },
+ {
+  "t": "Child with cough and fast breathing",
+  "c": "Paediatrics",
+  "src": "STG 4.3.4",
+  "i": "A mother with a 2-year-old: “She has a cough and seems to breathe quickly.”",
+  "q": [
+   [
+    "Can you count her breaths for one minute?",
+    "About 48 per minute.",
+    1
+   ],
+   [
+    "Is the lower chest sucking in when she breathes?",
+    "Yes, it pulls in.",
+    1
+   ],
+   [
+    "Is she drinking, or very sleepy, or has she had fits?",
+    "Drinking less. No fits.",
+    1
+   ],
+   [
+    "How many siblings does she have?",
+    "Two.",
+    0
+   ]
+  ],
+  "d": [
+   [
+    "Refer urgently to a health facility",
+    40,
+    "Fast breathing (40 or more at 12 months to 5 years) with chest indrawing is pneumonia needing urgent assessment."
+   ],
+   [
+    "Sell amoxicillin and send home",
+    0,
+    "Chest indrawing signals severe disease; she needs examination."
+   ],
+   [
+    "Sell cough syrup",
+    0,
+    "Does not address the danger signs."
+   ],
+   [
+    "Wait two days and review",
+    0,
+    "Delay is unsafe."
+   ]
+  ],
+  "o": [
+   [
+    "Go to the clinic today without delay",
+    1
+   ],
+   [
+    "Keep feeding or breastfeeding on the way",
+    1
+   ],
+   [
+    "Go to the nearest hospital at once if lips turn blue or she cannot drink",
+    1
+   ],
+   [
+    "Give cough syrup instead of seeing a clinician",
+    0
+   ],
+   [
+    "Wait overnight to see",
+    0
+   ]
+  ]
+ },
+ {
+  "t": "High blood pressure reading",
+  "c": "Chronic disease",
+  "src": "STG 5.6.1",
+  "i": "A 52-year-old man: “My BP at the pharmacy was high. Give me pressure tablets.” After rest it reads 164/102.",
+  "q": [
+   [
+    "Have you ever been diagnosed with hypertension or taken BP medicine?",
+    "Never.",
+    1
+   ],
+   [
+    "Headache, chest pain, vision changes or weakness?",
+    "None at the moment.",
+    1
+   ],
+   [
+    "Smoking, alcohol, diabetes, family history?",
+    "Smokes and drinks beer. Father had a stroke.",
+    1
+   ],
+   [
+    "What is your job?",
+    "Taxi driver.",
+    0
+   ]
+  ],
+  "d": [
+   [
+    "Refer to a clinic for assessment and prescribed treatment, with lifestyle advice",
+    40,
+    "Reading is in stage 2 range (160/100 or more): confirm, investigate and treat under a prescriber."
+   ],
+   [
+    "Sell amlodipine and a diuretic",
+    0,
+    "Prescription-only; no diagnosis or assessment yet."
+   ],
+   [
+    "Say it is normal for his age",
+    0,
+    "Incorrect and dangerous."
+   ],
+   [
+    "Sell aspirin",
+    0,
+    "Not appropriate."
+   ]
+  ],
+  "o": [
+   [
+    "Reduce salt, stop smoking, cut alcohol, exercise",
+    1
+   ],
+   [
+    "Have BP checked regularly and see the clinic soon",
+    1
+   ],
+   [
+    "Go to emergency care for severe headache, chest pain, weakness or vision loss",
+    1
+   ],
+   [
+    "Borrow someone else’s BP tablets for now",
+    0
+   ],
+   [
+    "Only visit a clinic once symptoms appear",
+    0
+   ]
+  ]
+ },
+ {
+  "t": "Diabetic who is shaky and sweaty",
+  "c": "Chronic disease",
+  "src": "STG 5.8.1.3",
+  "i": "A woman on glibenclamide staggers in, sweating and trembling: “I feel strange.”",
+  "q": [
+   [
+    "Are you awake and able to swallow?",
+    "Yes, awake and can swallow.",
+    1
+   ],
+   [
+    "Have you eaten today?",
+    "I skipped lunch.",
+    1
+   ],
+   [
+    "Can we check your blood sugar?",
+    "The meter reads 3.2 mmol/L.",
+    1
+   ],
+   [
+    "How old is your car?",
+    "Ten years.",
+    0
+   ]
+  ],
+  "d": [
+   [
+    "15 g fast sugar (200 ml juice or soft drink, or 3 teaspoons sugar), recheck in 15 minutes, repeat until 6.0 mmol/L or above, then a meal",
+    40,
+    "This is the 15-15-15 rule for mild hypoglycaemia."
+   ],
+   [
+    "Take her next glibenclamide dose",
+    0,
+    "Never take hypoglycaemic agents while low."
+   ],
+   [
+    "Give insulin",
+    0,
+    "Would worsen hypoglycaemia."
+   ],
+   [
+    "Wait an hour and see",
+    0,
+    "Unsafe delay."
+   ]
+  ],
+  "o": [
+   [
+    "Recheck sugar every 15 minutes until it is 6.0 or above",
+    1
+   ],
+   [
+    "Eat a meal or snack once recovered",
+    1
+   ],
+   [
+    "Do not take diabetes tablets while sugar is low; see your clinician",
+    1
+   ],
+   [
+    "Skip meals to avoid sugar",
+    0
+   ],
+   [
+    "Double the next dose to catch up",
+    0
+   ]
+  ]
+ },
+ {
+  "t": "Snake bite brought in by a friend",
+  "c": "Emergency",
+  "src": "STG 1.2.3",
+  "i": "Two men carry in a third: “A snake bit him on the lower leg about 20 minutes ago.”",
+  "q": [
+   [
+    "Where and when exactly was he bitten?",
+    "Right lower leg, 20 minutes ago.",
+    1
+   ],
+   [
+    "Any numbness, breathing trouble, bleeding or rapid swelling?",
+    "Pain and swelling starting. Tingling around the mouth.",
+    1
+   ],
+   [
+    "Has anything been tied or applied?",
+    "A belt tied tightly above the bite.",
+    1
+   ],
+   [
+    "What colour was his shirt?",
+    "Blue.",
+    0
+   ]
+  ],
+  "d": [
+   [
+    "Keep him still, immobilise the leg, remove rings and tight items including the belt, get to hospital immediately",
+    40,
+    "Do not apply a tourniquet; immobilise and get to hospital for assessment and antivenom."
+   ],
+   [
+    "Tighten the belt",
+    0,
+    "Tourniquets are not recommended."
+   ],
+   [
+    "Cut the bite and suck",
+    0,
+    "Harmful and ineffective."
+   ],
+   [
+    "Apply herbs and watch",
+    0,
+    "Delays life-saving care."
+   ]
+  ],
+  "o": [
+   [
+    "Keep the limb still and the patient calm",
+    1
+   ],
+   [
+    "Do not catch or handle the snake",
+    1
+   ],
+   [
+    "Go to hospital as soon as possible",
+    1
+   ],
+   [
+    "Apply a tourniquet",
+    0
+   ],
+   [
+    "Give alcohol or herbs",
+    0
+   ]
+  ]
+ },
+ {
+  "t": "Burning urine in pregnancy",
+  "c": "Maternal health",
+  "src": "STG 5.10.2",
+  "i": "A woman, 26 weeks pregnant: “It burns when I pass urine.”",
+  "q": [
+   [
+    "Any fever or back or side pain?",
+    "Yes, fever and pain in the right side.",
+    1
+   ],
+   [
+    "Any vomiting?",
+    "Vomited twice.",
+    1
+   ],
+   [
+    "Any contractions, bleeding, or reduced baby movements?",
+    "None.",
+    1
+   ],
+   [
+    "What do you do for a living?",
+    "Teacher.",
+    0
+   ]
+  ],
+  "d": [
+   [
+    "Refer the same day for assessment and supervised antibiotics",
+    40,
+    "UTI in pregnancy or with fever and flank pain is complicated and needs culture and clinical care."
+   ],
+   [
+    "Sell nitrofurantoin and send her home",
+    0,
+    "Not suitable for complicated UTI."
+   ],
+   [
+    "Advise cranberry juice",
+    0,
+    "No substitute for treatment."
+   ],
+   [
+    "Paracetamol only",
+    0,
+    "Does not treat the infection."
+   ]
+  ],
+  "o": [
+   [
+    "Go to the clinic today and mention you are pregnant",
+    1
+   ],
+   [
+    "Drink plenty of fluids",
+    1
+   ],
+   [
+    "Go to hospital at once for contractions, bleeding or reduced movements",
+    1
+   ],
+   [
+    "Take a friend’s leftover antibiotics",
+    0
+   ],
+   [
+    "Hold your urine until the morning",
+    0
+   ]
+  ]
+ },
+ {
+  "t": "Severe headache with fever and stiff neck",
+  "c": "Emergency",
+  "src": "STG 5.5.2.3",
+  "i": "A 28-year-old man: “My head is killing me. I want strong painkillers.”",
+  "q": [
+   [
+    "How long have you had fever and headache?",
+    "Since yesterday, worse today.",
+    1
+   ],
+   [
+    "Is your neck stiff or painful to bend?",
+    "Yes, I cannot bring my chin down.",
+    1
+   ],
+   [
+    "Does light hurt your eyes? Any vomiting, confusion, rash or fits?",
+    "Light hurts. Vomited once. Slightly drowsy.",
+    1
+   ],
+   [
+    "What do you do for work?",
+    "Builder.",
+    0
+   ]
+  ],
+  "d": [
+   [
+    "Send immediately to hospital as an emergency (suspected meningitis)",
+    40,
+    "Fever, headache, neck stiffness, photophobia and drowsiness need urgent hospital care."
+   ],
+   [
+    "Paracetamol and rest",
+    0,
+    "Delays life-saving treatment."
+   ],
+   [
+    "Sell an antimalarial",
+    0,
+    "Does not address suspected meningitis."
+   ],
+   [
+    "Sell antibiotic tablets",
+    0,
+    "Needs hospital-level injectable treatment."
+   ]
+  ],
+  "o": [
+   [
+    "Go to hospital now, do not wait",
+    1
+   ],
+   [
+    "Do not travel alone; have someone accompany you",
+    1
+   ],
+   [
+    "Tell staff about fever, stiff neck and drowsiness",
+    1
+   ],
+   [
+    "Sleep it off",
+    0
+   ],
+   [
+    "Take painkillers and see a clinic tomorrow",
+    0
+   ]
+  ]
+ },
+ {
+  "t": "Itching worse at night",
+  "c": "Skin",
+  "src": "STG 5.12.4.2",
+  "i": "A mother with a 10-year-old: “He scratches all night and siblings are itchy too.”",
+  "q": [
+   [
+    "Where is the rash?",
+    "Between fingers and wrists, small bumps.",
+    1
+   ],
+   [
+    "Is the itching worse at night?",
+    "Yes, much worse.",
+    1
+   ],
+   [
+    "Is anyone else at home itching?",
+    "Yes, two siblings.",
+    1
+   ],
+   [
+    "Which school does he attend?",
+    "Local primary school.",
+    0
+   ]
+  ],
+  "d": [
+   [
+    "Permethrin 5% cream from neck down, wash off after 8 to 24 hours, treat all household contacts",
+    40,
+    "First choice; also launder clothes and bedding."
+   ],
+   [
+    "Benzyl benzoate 25%",
+    0,
+    "Not recommended in children."
+   ],
+   [
+    "Hydrocortisone cream only",
+    0,
+    "Does not kill the mites."
+   ],
+   [
+    "Antifungal cream",
+    0,
+    "Wrong cause."
+   ]
+  ],
+  "o": [
+   [
+    "Treat everyone in the household at the same time",
+    1
+   ],
+   [
+    "Wash clothes and bedding in warm water and dry in the sun",
+    1
+   ],
+   [
+    "Re-apply if hands are washed within 8 hours",
+    1
+   ],
+   [
+    "Treat only the child",
+    0
+   ],
+   [
+    "Share towels and clothes as usual",
+    0
+   ]
+  ]
+ }
+]
