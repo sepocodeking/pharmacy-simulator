@@ -1,9 +1,9 @@
 var CASES=[];
 var app=document.getElementById("app"),st=null;
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
-function ld(){try{return JSON.parse(localStorage.getItem("ps_best")||"{}")}catch(e){return{}}}
-function sv(k,v){try{var b=ld();if(!(b[k]>=v)){b[k]=v;localStorage.setItem("ps_best",JSON.stringify(b))}}catch(e){}}
-function menu(){st=null;var b=ld(),h='<h1>Pharmacy Simulator</h1><p class="mut">Zambia retail pharmacy practice</p><div class="note">Training draft. Cases are drafted from the Zambia Standard Treatment Guidelines and must be reviewed by a qualified pharmacist before real use. Cases in this release: '+CASES.length+'.</div>';
+function ld(){try{return JSON.parse(localStorage.getItem("ps_best_"+Welcome.uid())||"{}")}catch(e){return{}}}
+function sv(k,v){try{var b=ld();if(!(b[k]>=v)){b[k]=v;localStorage.setItem("ps_best_"+Welcome.uid(),JSON.stringify(b))}}catch(e){}}
+function menu(){st=null;var b=ld(),h=Welcome.bar()+'<h1>Pharmacy Simulator</h1><p class="mut">Zambia retail pharmacy practice</p><div class="note">Training draft. Cases are drafted from the Zambia Standard Treatment Guidelines and must be reviewed by a qualified pharmacist before real use. Cases in this release: '+CASES.length+'.</div>';
 CASES.forEach(function(c,i){h+='<button class="case" onclick="start('+i+')"><span><b>'+(i+1)+'. '+c.t+'</b><br><span class="tag">'+c.c+' · '+c.src+'</span></span><span class="best">'+(b[i]!=null?b[i]+'/100':'')+'</span></button>'});
 app.innerHTML=h;window.scrollTo(0,0)}
 function start(i){var c=CASES[i];st={k:i,p:0,asked:[],dec:null,co:[],dO:shuf(c.d.map(function(_,n){return n})),cO:shuf(c.o.map(function(_,n){return n}))};render()}
@@ -41,5 +41,5 @@ h+='</ul></div><p class="mut">Source: '+c.src+'</p><button class="main" onclick=
 if(st.k<CASES.length-1)h+='<button class="main" onclick="start('+(st.k+1)+')">Next case</button>';
 h+='<button class="main sec" onclick="menu()">All cases</button>';return h}
 
-fetch("cases.json").then(function(r){return r.json()}).then(function(d){CASES=d;menu()}).catch(function(){document.getElementById("app").innerHTML="<p>Could not load cases. Serve this folder over http (GitHub Pages, Netlify or a local server) rather than opening the file directly.</p>"});
+fetch("cases.json").then(function(r){return r.json()}).then(function(d){CASES=d;Welcome.start(menu)}).catch(function(){document.getElementById("app").innerHTML="<p>Could not load cases. Serve this folder over http (GitHub Pages, Netlify or a local server) rather than opening the file directly.</p>"});
 if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}

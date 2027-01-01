@@ -1,0 +1,31 @@
+.wl{position:fixed;inset:0;z-index:100;overflow:auto;background:linear-gradient(160deg,#6f93e6 0%,#3f66c4 55%,#2a4796 100%);color:#fff;font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.wl *{box-sizing:border-box}
+.wl-in{min-height:100%;max-width:480px;margin:0 auto;padding:26px 22px;display:flex;flex-direction:column;justify-content:center;gap:12px;text-align:center;position:relative}
+.wl h1{font-size:30px;line-height:1.15;letter-spacing:2px;margin:6px 0;text-shadow:0 2px 6px rgba(0,0,0,.35)}
+.wl h2{font-size:26px;margin:0 0 6px;text-align:left}
+.wl p{margin:4px 0}
+.wl-tag{font-size:17px;opacity:0;animation:wlUp .8s ease 1.4s forwards}
+.wl-logo{width:120px;height:120px;margin:0 auto;animation:wlPop .9s cubic-bezier(.2,1.4,.4,1) both}
+.wl-title{opacity:0;animation:wlUp .8s ease .6s forwards}
+.wl-prog{height:6px;border-radius:6px;background:rgba(255,255,255,.25);overflow:hidden;margin:18px 12px 0}
+.wl-prog i{display:block;height:100%;width:0;background:#fa5f6b;animation:wlFill 5s linear forwards}
+.wl-skip{position:absolute;top:14px;right:16px;background:transparent;border:1px solid rgba(255,255,255,.7);color:#fff;border-radius:20px;padding:6px 14px;font:inherit;cursor:pointer}
+.wl-vid{width:100%;max-height:44vh;border-radius:16px;object-fit:cover}
+.wl-btn{display:block;width:100%;border:0;border-radius:6px;padding:15px;font:inherit;font-weight:700;color:#fff;background:#fa5f6b;cursor:pointer;margin-top:6px}
+.wl-btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.85)}
+.wl-btn:disabled{opacity:.5}
+.wl-link{background:none;border:0;color:#ffd0d4;font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;padding:6px}
+.wl label{display:block;text-align:left;font-size:13px;font-weight:700;color:#ffb3b9;margin-top:12px}
+.wl input[type=email],.wl input[type=text],.wl input[type=password]{width:100%;background:transparent;border:0;border-bottom:2px solid rgba(255,255,255,.8);color:#fff;font:inherit;padding:8px 2px;outline:none}
+.wl input::placeholder{color:rgba(255,255,255,.7)}
+.wl-chk{display:flex;gap:10px;align-items:flex-start;text-align:left;font-size:14px;margin-top:16px}
+.wl-chk input{margin-top:3px;width:20px;height:20px;accent-color:#fa5f6b;flex:none}
+.wl-err{background:rgba(0,0,0,.3);border-radius:8px;padding:8px 10px;font-size:14px;text-align:left;margin-top:10px}
+.wl-sm{font-size:13px;opacity:.85}
+.wl-form{text-align:left}
+.wl-bar2{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:0 0 6px;font-size:13px;color:var(--mut)}
+.wl-bar2 button{background:var(--pri);color:var(--priink);border:0;border-radius:8px;padding:6px 12px;font:inherit;font-weight:600;cursor:pointer;white-space:nowrap}
+@keyframes wlPop{from{transform:scale(.2) rotate(-25deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes wlUp{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+@keyframes wlFill{to{width:100%}}
+@media (prefers-reduced-motion:reduce){.wl *{animation-duration:.01s!important;animation-delay:0s!important}}
