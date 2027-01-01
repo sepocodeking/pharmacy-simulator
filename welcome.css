@@ -29,3 +29,10 @@
 @keyframes wlUp{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
 @keyframes wlFill{to{width:100%}}
 @media (prefers-reduced-motion:reduce){.wl *{animation-duration:.01s!important;animation-delay:0s!important}}
+.hud{font-size:15px;text-align:center}
+.tier{font-size:16px;margin:18px 0 0;color:var(--pri)}
+.pat{height:8px;border-radius:8px;background:var(--line);overflow:hidden;margin:2px 0 10px}
+.pat i{display:block;height:100%;background:var(--pri);transition:width .3s}
+.opt.wrong{border-color:var(--bad)}
+.opt:disabled{opacity:1}
+.case:disabled{opacity:.55}
